@@ -12,3 +12,5 @@ From there, download the corresponding file for your platform from the Assets li
 | macOS                | `-mac.zip`, `.dmg` |
 
 Then simply follow the usual install instructions for your platform.
+
+May be useful: [a guide on using AppImages from *It's FOSS*](https://itsfoss.com/use-appimage-linux).
