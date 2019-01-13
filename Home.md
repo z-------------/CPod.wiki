@@ -1,1 +1,1 @@
-placeholder
+Please choose a topic from the sidebar.
