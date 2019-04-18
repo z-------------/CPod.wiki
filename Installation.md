@@ -13,4 +13,4 @@ From there, download the corresponding file for your platform from the Assets li
 
 Then simply follow the usual install steps for your platform.
 
-<sup>1</sup>May be useful: [a guide from *It's FOSS* on using AppImages](https://itsfoss.com/use-appimage-linux).
+<sup>1</sup> May be useful: [a guide from *It's FOSS* on using AppImages](https://itsfoss.com/use-appimage-linux).
