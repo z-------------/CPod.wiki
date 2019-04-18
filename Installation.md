@@ -4,13 +4,13 @@ For the newest features and fixes, go to the [latest (pre-)release](https://gith
 
 From there, download the corresponding file for your platform from the Assets list:
 
-| Platform             | Filename ending    |
-|----------------------|--------------------|
-| Windows              | `.exe`             |
-| Debian, Ubuntu, etc. | `.deb`             |
-| Linux (other)        | `.AppImage`        |
-| macOS                | `-mac.zip`, `.dmg` |
+| Platform             | Filename ending         |
+|----------------------|-------------------------|
+| Windows              | `.exe`                  |
+| Debian, Ubuntu, etc. | `.deb`                  |
+| Linux (other)        | `.AppImage`<sup>1</sup> |
+| macOS                | `-mac.zip`, `.dmg`.     |
 
 Then simply follow the usual install steps for your platform.
 
-May be useful: [a guide from *It's FOSS* on using AppImages](https://itsfoss.com/use-appimage-linux).
+<sup>1</sup>May be useful: [a guide from *It's FOSS* on using AppImages](https://itsfoss.com/use-appimage-linux).
