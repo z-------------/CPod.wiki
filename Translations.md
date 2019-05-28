@@ -28,7 +28,7 @@ Replace each string with the translated equivalent.
 
 Please ensure that the JSON syntax is correct, otherwise the file will be unreadable by CPod.
 
-If you are working on a downloaded copy of CPod, rather than directly on GitHub, you can make use of the `bin/i18n-progress.js` script to check that all keys have been translated. Simply pass in your locale name (filename, minus the `.json`) and it will display translation progress as a percentage and list all untranslated keys.
+If you have CPod set up locally, you can simply create an empty file with the correct filename, then run `gulp i18n`. This will populate the new file with the keys and empty strings. You can then use the `bin/i18n-progress.js` script, passing in the locale name (filename, minus the `.json`), to see translation progress and a list of untranslated keys.
 
 ## Aliases
 
