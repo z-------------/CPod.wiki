@@ -26,7 +26,7 @@ Copy the contents of the canonical English locale from [`en.json`](https://githu
 
 Replace each string with the translated equivalent.
 
-Please ensure that the JSON syntax is correct, otherwise the file will be unreadable by CPod. GitHub's editor highlights errors in red.
+Please ensure that the JSON syntax is correct, otherwise the file will be unreadable by CPod.
 
 If you are working on a downloaded copy of CPod, rather than directly on GitHub, you can make use of the `bin/i18n-progress.js` script to check that all keys have been translated. Simply pass in your locale name (filename, minus the `.json`) and it will display translation progress as a percentage and list all untranslated keys.
 
