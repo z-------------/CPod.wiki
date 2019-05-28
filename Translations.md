@@ -14,7 +14,7 @@ Examples:
 |---|---|
 | English (generic) | `en.json` |
 | Portuguese (generic) | `pt.json` |
-| Brazilian Portuguese | `pt_BR.json` |
+| Portuguese (Brazilian) | `pt_BR.json` |
 | Chinese (Traditional) | `zh_TW.json` |
 | Chinese (Simplified) | `zh_CN.json` |
 
