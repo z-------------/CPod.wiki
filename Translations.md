@@ -36,7 +36,7 @@ In some cases it is desirable to create an empty locale which simply points to a
 
 This type of locale does not appear in CPod's languages list, but is called upon internally when CPod performs automatic locale detection.
 
-To create such a locale alias, create a new file with a filename [as described above](#filenames). The file contents are as follows:
+To create such a locale alias, create a new file with a filename [as described above](#filenames). The file contents are as follows (`zh_HK.json` shown as an example)
 
 ```json
 {
